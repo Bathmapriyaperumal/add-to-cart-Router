@@ -1,0 +1,51 @@
+/* app.css - simple responsive styles */
+
+:root{
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --bg: #f3f4f6;
+  --card: #ffffff;
+}
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#111;background:var(--bg);-webkit-font-smoothing:antialiased}
+.container{max-width:1080px;margin:0 auto;padding:20px}
+
+/* Header */
+.site-header{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+.header-inner{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.logo{font-weight:700;color:var(--accent);text-decoration:none}
+.nav .nav-link{margin-left:18px;color:#111;text-decoration:none}
+.badge{display:inline-block;background:var(--accent);color:white;border-radius:999px;padding:3px 8px;font-size:12px;margin-left:6px;vertical-align:middle}
+
+/* Product grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border-radius:8px;padding:12px;box-shadow:0 1px 3px rgba(0,0,0,0.06);display:flex;flex-direction:column}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:6px;margin-bottom:12px}
+.card h3{margin:0;font-size:16px}
+.card p{margin:8px 0;color:var(--muted);font-size:13px;min-height:36px}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+.btn{background:var(--accent);color:white;padding:8px 12px;border-radius:6px;border:0;cursor:pointer}
+.btn.ghost{background:#efefef;color:#111}
+.btn.danger{background:#ef4444}
+
+/* Cart list */
+.cart-item{display:flex;gap:12px;align-items:center;background:var(--card);padding:12px;border-radius:8px;margin-bottom:12px}
+.cart-item img{width:90px;height:72px;object-fit:cover;border-radius:6px}
+.qty-controls{display:flex;align-items:center;gap:8px}
+.qty-controls button{padding:6px 10px;border-radius:6px;border:1px solid #ddd;background:white;cursor:pointer}
+
+/* Right side summary */
+.summary{background:var(--card);padding:12px;border-radius:8px}
+.summary .row{display:flex;justify-content:space-between;margin:8px 0}
+.summary .total{font-weight:700;font-size:18px}
+
+/* Footer small */
+.footer{padding:12px;text-align:center;color:var(--muted);font-size:13px;margin-top:18px}
+
+/* Responsiveness */
+@media (max-width:640px){
+  .header-inner{padding:12px}
+  .card img{height:140px}
+  .cart-item img{width:72px;height:58px}
+}
